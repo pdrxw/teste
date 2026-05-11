@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-size: 16px;
+    background-color: gray;
+}
+
+.main {
+    height: 100vh;
+    width: 40%;
+    background-color: white;
+    margin: 0 auto;
+    display: flex;
+}
+
+.esquerda {
+    width: 40%;
+    padding: 0 4em;
+}
+
+.direita {
+    width: 60%;
+    background-color: lightblue;
+}
+
+.lista {
+    display: flex; 
+    flex-direction: column;
+    text-align: left;
+    list-style-type: none;
+    border-bottom: 1px dashed black;
+}
+
+.lista > div:last-child {
+
+}
+
+.lista > div:first-child {
+    padding-top: 2em;
+}
+
+.lista-container {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.item-lista {
+
+}
